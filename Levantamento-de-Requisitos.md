@@ -12,3 +12,10 @@
 * **Entradas**: Texto
 * **Comportamento**: O sistema irá verificar se o usuário está cadastrado e se ele está logado no sistema
 * **Saídas**: Confirmação ou Motivo da Falha
+
+------------------------------------------------------------------------------------------
+
+# [RNF001] ??????
+* **Entradas**:
+* **Comportamento**:
+* **Saídas**:

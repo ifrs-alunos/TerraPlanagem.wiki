@@ -19,3 +19,13 @@
 * **Entradas**:
 * **Comportamento**:
 * **Saídas**:
+
+# [RNF002] ??????
+* **Entradas**:
+* **Comportamento**:
+* **Saídas**:
+
+# [RNF003] ??????
+* **Entradas**:
+* **Comportamento**:
+* **Saídas**:

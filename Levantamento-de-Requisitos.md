@@ -8,17 +8,19 @@
 * **Comportamento**: O sistema irá verificar se o usuário está cadastrado e se as informações estão corretas
 * **Saídas**: Confirmação ou Motivo da Falha
 
-# [RF003] Comentar nas Publicações
+# [RF003] Perfil de Usuário
+
+# [RF004] Comentar nas Publicações
 * **Entradas**: Texto
 * **Comportamento**: O sistema irá verificar se o usuário está cadastrado e se ele está logado no sistema
 * **Saídas**: Confirmação ou Motivo da Falha
 
 ------------------------------------------------------------------------------------------
 
-# [RNF001] ??????
-* **Entradas**:
-* **Comportamento**:
-* **Saídas**:
+# [RNF001] Alterações das Informações do Perfil
+* **Entradas**: Nome, Foto e descrição do perfil
+* **Comportamento**: Dados serão armazenados no banco de dados e substituirão os dados antigos
+* **Saídas**: Confirmação ou Alerta de Falha
 
 # [RNF002] ??????
 * **Entradas**:

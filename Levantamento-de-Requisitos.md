@@ -25,7 +25,7 @@
 * **Comportamento**: Dados serão armazenados no banco de dados e substituirão os dados antigos
 * **Saídas**: Confirmação ou Motivo de Falha
 
-# [RNF002] ??????
-* **Entradas**:
-* **Comportamento**:
-* **Saídas**:
+# [RNF002] Alterações das Publicações
+* **Entradas**: Título da publicação, texto e imagem
+* **Comportamento**: O sistema irá mostrar todas as postagens do usuário e permitirá a alteração da publicação
+* **Saídas**: Confirmação ou Motivo de Falha

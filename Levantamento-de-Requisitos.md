@@ -8,7 +8,10 @@
 * **Comportamento**: O sistema irá verificar se o usuário está cadastrado e se as informações estão corretas
 * **Saídas**: Confirmação ou Motivo da Falha
 
-# [RF003] Perfil de Usuário
+# [RF003] Cadastro de Publicações
+* **Entradas**: Título, texto e imagem (se o usuário quiser ele pode ou não upar uma imagem no post)
+* **Comportamento**: O sistema vai ter campos para preencher com título da publicação, texto e um campo opcional para imagem
+* **Saídas**: Confirmação ou Motivo de Falha
 
 # [RF004] Comentar nas Publicações
 * **Entradas**: Texto
@@ -18,16 +21,11 @@
 ------------------------------------------------------------------------------------------
 
 # [RNF001] Alterações das Informações do Perfil
-* **Entradas**: Nome, Foto e descrição do perfil
+* **Entradas**: Nome, Foto e Senha
 * **Comportamento**: Dados serão armazenados no banco de dados e substituirão os dados antigos
-* **Saídas**: Confirmação ou Alerta de Falha
+* **Saídas**: Confirmação ou Motivo de Falha
 
 # [RNF002] ??????
-* **Entradas**:
-* **Comportamento**:
-* **Saídas**:
-
-# [RNF003] ??????
 * **Entradas**:
 * **Comportamento**:
 * **Saídas**:

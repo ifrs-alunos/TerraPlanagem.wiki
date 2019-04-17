@@ -1,1 +1,1 @@
-# Bem vindo à Wiki do projeto Terra Planagem 🤓
+## Bem vindo(a) à página principal do projeto Terra Planagem 🤓

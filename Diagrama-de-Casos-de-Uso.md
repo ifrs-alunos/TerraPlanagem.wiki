@@ -1,1 +1,1 @@
-![](https://ibb.co/1mbVsxc)
+![](https://i.ibb.co/hmC5Xv0/Daw-Antithesis-Usu-rio.png)

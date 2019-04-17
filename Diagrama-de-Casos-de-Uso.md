@@ -1,1 +1,1 @@
-![](https://drive.google.com/open?id=1fPGcXZrBwlA8qGuit96JyT17SwVa-yW6)
+![](https://drive.google.com/file/d/1fPGcXZrBwlA8qGuit96JyT17SwVa-yW6/view)

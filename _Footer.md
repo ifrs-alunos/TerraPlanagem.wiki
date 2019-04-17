@@ -1,0 +1,1 @@
+_"Se algo pode dar errado, dará" - Murphy_

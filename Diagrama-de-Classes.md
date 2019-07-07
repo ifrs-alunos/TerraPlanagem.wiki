@@ -1,0 +1,1 @@
+![](https://i.ibb.co/zS7TwMB/Antithesis-Diagrama-de-Classes.jpg)
